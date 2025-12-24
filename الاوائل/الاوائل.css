@@ -1,0 +1,63 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    background: #f4f6fb;
+    color: #333;
+}
+
+.header {
+    background: linear-gradient(to left, #5381d6, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.students {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 2fr));
+    gap: 60px;
+    padding: 20px;
+    margin-left: 350px;
+    margin-right: 350px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.card span {
+    display: inline-block;
+    margin-top: 10px;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.footer {
+    background: #5381d6;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+    font-size: 20px;
+}
